@@ -1,0 +1,23 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow mb-4">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">📚 Sistema Biblioteca</a>
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto"> <li class="nav-item">
+          <a class="nav-link" routerLink="/clientes" routerLinkActive="active">👥 Actualizar Clientes</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/libros" routerLinkActive="active">📖actualizar Libros</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container p-4 bg-light border rounded shadow-sm">
+  <router-outlet></router-outlet>
+</div>

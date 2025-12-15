@@ -1,0 +1,27 @@
+<div class="col-md-6 offset-md-3">
+    <h3 class="text-center">Crear Cliente</h3>
+    
+    <form (ngSubmit)="onSubmit()">
+        
+        <div class="form-group">
+            <label>Nombres:</label>
+            <input type="text" 
+                   class="form-control" 
+                   id="nombres" 
+                   name="nombres" 
+                   [(ngModel)]="cliente.nombres">
+        </div>
+
+        <div class="form-group">
+            <label>Apellidos:</label>
+            <input type="text" 
+                   class="form-control" 
+                   id="apellidos" 
+                   name="apellidos" 
+                   [(ngModel)]="cliente.apellidos">
+        </div>
+
+        <br>
+        <button class="btn btn-success" type="submit">Guardar</button>
+    </form>
+</div>

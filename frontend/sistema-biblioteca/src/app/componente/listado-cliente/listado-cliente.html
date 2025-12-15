@@ -1,0 +1,35 @@
+<div class="card shadow-sm">
+    <div class="card-header bg-secondary text-white d-flex justify-content-between align-items-center">
+        <h3 class="mb-0">Listado de Clientes</h3>
+        <button class="btn btn-success" routerLink="/crear-cliente">
+            <i class="fas fa-plus"></i> Nuevo Cliente
+        </button>
+    </div>
+    <div class="card-body p-0"> <div class="table-responsive">
+            <table class="table table-hover table-striped mb-0">
+                <thead class="table-primary text-center">
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombres</th>
+                        <th>Apellidos</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody class="text-center">
+                    <tr *ngFor="let cliente of clientes">
+                        <td>{{ cliente.id }}</td>
+                        <td>{{ cliente.nombres }}</td>
+                        <td>{{ cliente.apellidos }}</td>
+                        <td>
+                            <div class="btn-group" role="group">
+                                <button class="btn btn-warning btn-sm" routerLink="/actualizar-cliente/{{cliente.id}}">Editar</button>
+                                <button class="btn btn-danger btn-sm" (click)="eliminarCliente(cliente.id)">Eliminar</button>
+                                <button class="btn btn-info btn-sm" routerLink="/detalles-cliente/{{cliente.id}}">Ver</button>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

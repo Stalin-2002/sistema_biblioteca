@@ -1,0 +1,36 @@
+<div class="container" style="margin-top: 20px;">
+    <h2 class="text-center">Listado de Libros</h2>
+
+    <button class="btn btn-primary my-3" routerLink="/crear-libro">Registrar Libro</button>
+
+    <table class="table table-striped">
+        <thead class="table-dark">
+            <tr>
+                <th>ID</th>
+                <th>Título</th>
+                <th>Autor</th>
+                <th>Precio</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let libro of libros">
+                <td>{{ libro.id }}</td>
+                <td>{{ libro.titulo }}</td>
+                <td>{{ libro.autor }}</td>
+                <td>{{ libro.precio }}</td>
+                <td>
+                    <button class="btn btn-info btn-sm" routerLink="/actualizar-libro/{{libro.id}}" style="margin-right: 10px;">
+                        Actualizar
+                    </button>
+                    <button class="btn btn-danger btn-sm" (click)="eliminarLibro(libro.id)" style="margin-right: 10px;">
+                        Eliminar
+                    </button>
+                    <button class="btn btn-info btn-sm" routerLink="/detalles-libro/{{libro.id}}">
+                        Detalles
+                    </button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
